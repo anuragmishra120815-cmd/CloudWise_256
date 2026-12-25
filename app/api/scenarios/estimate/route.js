@@ -1,4 +1,4 @@
-import { calculateCosts } from "../../../lib/costCalculator";
+import { calculateCosts } from "../../../../lib/costCalculator.js";
 
 export async function POST(request) {
   try {
